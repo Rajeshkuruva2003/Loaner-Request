@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Log" section_id="31643290644203107f44891f3981525d" sys_domain="global" table="x_cdltd_loaner_r_0_loaner_requests" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-09 07:04:34</sys_created_on>
+            <sys_id>82643290644203107f44891f398152f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Log" display_value="Log" name="x_cdltd_loaner_r_0_loaner_requests" sys_domain="global" view="Default view">31643290644203107f44891f3981525d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-09 07:04:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-09 07:04:34</sys_created_on>
+            <sys_id>06643290644203107f44891f398152f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Log" display_value="Log" name="x_cdltd_loaner_r_0_loaner_requests" sys_domain="global" view="Default view">31643290644203107f44891f3981525d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-09 07:04:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>activity.xml</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-09 07:04:34</sys_created_on>
+            <sys_id>86643290644203107f44891f398152f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter>
+            <sys_ui_section caption="Log" display_value="Log" name="x_cdltd_loaner_r_0_loaner_requests" sys_domain="global" view="Default view">31643290644203107f44891f3981525d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-09 07:04:34</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Log</caption>
+            <header>false</header>
+            <name>x_cdltd_loaner_r_0_loaner_requests</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-09 07:04:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>31643290644203107f44891f3981525d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_cdltd_loaner_r_0_loaner_requests</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5152a633c83503107f44c700483a27fd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Loaner Request">5152a633c83503107f44c700483a27fd</sys_scope>
+            <sys_update_name>sys_ui_section_31643290644203107f44891f3981525d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-09 07:04:33</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">5152a633c83503107f44c700483a27fd</application>
+        <file_path/>
+        <instance_id>7dc25db7937d0714eaceb57c5cba108d</instance_id>
+        <instance_name>nowlearning-nlinst04395617-6q3cz-0001</instance_name>
+        <name>sys_ui_section_31643290644203107f44891f3981525d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Log" section_id="31643290644203107f44891f3981525d" sys_domain="global" table="x_cdltd_loaner_r_0_loaner_requests" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>comments</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-09 07:04:34</sys_created_on><sys_id>82643290644203107f44891f398152f4</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Log" display_value="Log" name="x_cdltd_loaner_r_0_loaner_requests" sys_domain="global" view="Default view">31643290644203107f44891f3981525d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-09 07:04:34</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>work_notes</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-09 07:04:34</sys_created_on><sys_id>06643290644203107f44891f398152f4</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Log" display_value="Log" name="x_cdltd_loaner_r_0_loaner_requests" sys_domain="global" view="Default view">31643290644203107f44891f3981525d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-09 07:04:34</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>activity.xml</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-09 07:04:34</sys_created_on><sys_id>86643290644203107f44891f398152f4</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter display_value="Activities (filtered)">444ea5c6bf310100e628555b3f0739d6</sys_ui_formatter><sys_ui_section caption="Log" display_value="Log" name="x_cdltd_loaner_r_0_loaner_requests" sys_domain="global" view="Default view">31643290644203107f44891f3981525d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-09 07:04:34</sys_updated_on><sys_user/><type>formatter</type></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Log</caption><header>false</header><name>x_cdltd_loaner_r_0_loaner_requests</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-09 07:04:33</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>31643290644203107f44891f3981525d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_cdltd_loaner_r_0_loaner_requests</sys_name><sys_overrides/><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5152a633c83503107f44c700483a27fd</sys_package><sys_policy/><sys_scope display_value="Loaner Request">5152a633c83503107f44c700483a27fd</sys_scope><sys_update_name>sys_ui_section_31643290644203107f44891f3981525d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-09 07:04:33</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1167036836</payload_hash>
+        <record_name>Loaner Requests</record_name>
+        <reverted_from/>
+        <source>a63aab80618203107f4491573e4bbaeb</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-09 07:04:34</sys_created_on>
+        <sys_id>c2647290644203107f44891f39815201</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f45b1490b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-09 07:04:34</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>4e647290f5420310544be9b4c1d5ad00</update_guid>
+        <update_guid_history>4e647290f5420310544be9b4c1d5ad00:1167036836</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-09 08:31:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>622dd7641af2431ea3b8b7fb167d5584</sys_id>
+        <sys_metadata>31643290644203107f44891f3981525d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Log</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5152a633c83503107f44c700483a27fd</sys_package>
+        <sys_parent display_value="Loaner Requests">6492aa33c83503107f44c700483a27a1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5152a633c83503107f44c700483a27fd</sys_scope>
+        <sys_scope_delete display_value="">18c441ac5c694d3a8f063d65d354a044</sys_scope_delete>
+        <sys_update_name>sys_ui_section_31643290644203107f44891f3981525d</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_31643290644203107f44891f3981525d">c2647290644203107f44891f39815201</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-09 08:31:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
